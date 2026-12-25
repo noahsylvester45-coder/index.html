@@ -1,6 +1,6 @@
 # Avalanche run
 
-A downhill skiing game that runs in the browser. Dodge the trees, hit the jumps and stay ahead of the yeti.
+A downhill skiing game with a top 10 leaderboard. It also plays offline.
 
-- `index.html` is the welcome page.
-- `game.html` is the game.
+- `public/` is the game.
+- `netlify/functions/scores.mts` is the leaderboard, served at `/api/scores`.
